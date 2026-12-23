@@ -20,7 +20,7 @@
 
 > 项目状态：QUANTSKILLS **社区项目（Community Project）**，未经官方审核 / 认证 / 背书。
 
-![tests](https://img.shields.io/badge/offline%20tests-21%20passing-success) ![build](https://img.shields.io/badge/build-evaluation--type-blue) ![license](https://img.shields.io/badge/license-MIT-lightgrey)
+![tests](https://img.shields.io/badge/offline%20tests-21%20passing-success) ![build](https://img.shields.io/badge/build-evaluation--type-blue) ![license](https://img.shields.io/badge/license-GPL--3.0--only-lightgrey)
 
 给交易策略做「体检报告」：六维评分卡把好坏量化到 0-100 分 + A/B/C/D 评级，替代"拍脑袋看收益曲线"。
 
@@ -104,3 +104,9 @@ out = run([{...策略A...}, {...策略B...}], config={"write": True})
 - 反例/梯度/边界测试与断点口径见 `开发产物/references/quality_evidence.md`
 
 > Community Project，仅供量化研究与教育示例，不构成投资建议。
+
+## 许可与维护
+
+本版本整体按 [GPL-3.0-only](LICENSE) 分发。原有 MIT 代码的版权和许可声明见 [NOTICE.md](NOTICE.md)。第三方数据仍遵循来源方的使用条款。QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。
+
+Cursor、Claude Code、Codex、Hermes 和 OpenClaw 共用根目录 [SKILL.md](SKILL.md)。请保留完整目录，按 [加载说明](agents/portable-loader.md) 从仓库根目录运行。
