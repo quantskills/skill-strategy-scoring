@@ -1,16 +1,23 @@
 ---
 name: strategy-scoring
 description: 策略打分 agent（策略体检报告）。当用户给出一个交易策略的回测指标（年化收益/回撤/夏普/胜率/t值/p值/样本量等），或要求"评估策略好坏/给策略打分/策略体检"时触发。用六维评分卡输出 0-100 综合分 + A/B/C/D 评级 + 六维得分 + 可解释诊断。核心脚本 strategy_score.py（纯函数零依赖）。
-license: MIT
+license: GPL-3.0-only
 metadata:
   organization: QuantSkills
   project_type: skill
   collection: strategy-scoring
 quantSkills:
+  organization: QuantSkills
+  organization_url: https://github.com/quantskills
+  repository: skill-strategy-scoring
+  repository_url: https://github.com/quantskills/skill-strategy-scoring
+  collection: strategy-evaluation
+  license: GPL-3.0-only
+  maintainer: pandaAI-homework
   project_type: skill
   category: strategy-evaluation
   tags: [quant, strategy, scoring, backtest, risk]
-  platforms: [claude-code, codex, cursor]
+  platforms: [claude-code, codex, cursor, hermes, openclaw]
   status: community-project
   summary_zh: "策略打分：六维评分卡量化策略好坏，输出 0-100 分 + A/B/C/D 评级。"
   summary_en: "Six-dimension strategy scoring card with 0-100 score and A/B/C/D rating."
@@ -89,3 +96,7 @@ metrics = {
 ## 实战样例
 
 见同目录 `开发产物/策略打分示例_龙虎榜策略.md`：上一期「龙虎榜跟榜」策略被打成 26.9 分 D 级，和回测证伪结论一致。
+
+## 运行与维护
+
+本项目由 pandaAI-homework 维护，QuantSkills 发布维护者为 abgyjaguo。五种运行环境均从本文件读取任务边界与使用方法。请保留开发产物和生产产物目录，按 [加载说明](agents/portable-loader.md) 操作。数据来源、运行参数与限制见 [项目清单](skill.yml)。仅供研究与教育，使用前需核对数据权限与适用假设，注意样本偏差和模型风险，不构成投资建议。
